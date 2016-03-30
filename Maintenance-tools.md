@@ -16,6 +16,6 @@
 1. Stop all the services, BIZ, WEB and CFMX services. 
 2. Open ServerConfig.properties of av.web and av.biz servers from {av.biz|av.web}\conf\av 
 3. Find the line below and change the value to 180 
-av.edms.ws.timeout.seconds=180 
-(If there is no any finding for the EDMS web service timeout in the server configuration file, then please add it.)
+   av.edms.ws.timeout.seconds=180 
+   (If there is no any finding for the EDMS web service timeout in the server configuration file, then please add it.)
 4. Restart BIZ, WEB and CFMX services.
