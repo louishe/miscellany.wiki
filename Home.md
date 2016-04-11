@@ -1,1 +1,1 @@
-Welcome to the miscellany wiki!
+Maintain the knowledge
