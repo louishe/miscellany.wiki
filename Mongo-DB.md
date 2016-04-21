@@ -1,3 +1,10 @@
+### createCollection()：创建集合
+### db.COLLECTION.drop()：删除集合
+### db.COLLECTION_NAME.insert(document)：插入文档
+### db.COLLECTION_NAME.update(SELECTION_CRITERIA,UPDATED_DATA)：更新文档
+### db.COLLECTION_NAME.save({_id:ObjectId(),NEW_DATA})：替换已存在的文档
+### db.COLLECTION_NAME.remove(DELECTION_CRITERIA)：删除文档
+
 # 1. Document之间的关系.
     1)嵌套
     2)引用
