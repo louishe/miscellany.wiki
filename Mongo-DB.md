@@ -83,5 +83,6 @@
     64位整型数-18
     Min key-255
     Max key-127
-    
+
+    db.shiyanlou.find({"name":{$type:2}})--find out all data that name is string
     
