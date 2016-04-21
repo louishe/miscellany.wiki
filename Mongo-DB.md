@@ -1,6 +1,6 @@
 # 1. Document之间的关系：
-   1) 嵌套.
-   2) 引用
+1. 嵌套.
+1. 引用.
 
     两个documents, user and address:
     {
