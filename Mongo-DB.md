@@ -1,47 +1,47 @@
-Document之间的关系：
-1. 嵌套.
-2. 引用
-两个documents, user and address:
-{
-   "name": "Tom Hanks",
-   "contact": "987654321",
-   "dob": "01-01-1991"
-}#user文档
+# 1. Document之间的关系：
+  ### 1) 嵌套.
+###   2) 引用
+### 两个documents, user and address:
+### {
+###    "name": "Tom Hanks",
+###    "contact": "987654321",
+###    "dob": "01-01-1991"
+### }#user文档
 
-{
-   "building": "22 A, Indiana Apt",
-   "pincode": 123456,
-   "city": "chengdu",
-   "state": "sichuan"
-}#address文档
+### {
+###    "building": "22 A, Indiana Apt",
+###    "pincode": 123456,
+###    "city": "chengdu",
+###    "state": "sichuan"
+### }#address文档
 
-嵌套--user嵌套address:
-{
-   "name": "Tom Hanks",
-   "contact": "987654321",
-   "dob": "01-01-1991",
-   "address":
-   [{
-   "building": "22 A, Indiana Apt",
-   "pincode": 123456,
-   "city": "chengdu",
-   "state": "sichuan"
-    },
-    {
-    "building": "170 A, Acropolis Apt",
-    "pincode": 456789,
-    "city": "beijing",
-    "state": "beijing"
-    }]
-}#这就是嵌入式的关系
+### 嵌套--user嵌套address:
+### {
+###    "name": "Tom Hanks",
+###    "contact": "987654321",
+###    "dob": "01-01-1991",
+###    "address":
+###    [{
+###    "building": "22 A, Indiana Apt",
+###    "pincode": 123456,
+###    "city": "chengdu",
+###    "state": "sichuan"
+###     },
+###     {
+###     "building": "170 A, Acropolis Apt",
+###     "pincode": 456789,
+###     "city": "beijing",
+###     "state": "beijing"
+###     }]
+### }#这就是嵌入式的关系
 
-引用--user引用address:
-{
-   "contact": "987654321",
-   "dob": "01-01-1991",
-   "name": "Tom Benzamin",
-   "address_ids": [
-      ObjectId("52ffc4a5d85242602e000000")    #对应address文档的id字段
-   ]
-}#这就是引用式关系
+### 引用--user引用address:
+### {
+###    "contact": "987654321",
+###    "dob": "01-01-1991",
+###    "name": "Tom Benzamin",
+###    "address_ids": [
+###       ObjectId("52ffc4a5d85242602e000000")    #对应address文档的id字段
+###    ]
+### }#这就是引用式关系
 
