@@ -51,6 +51,8 @@
     db.COLLECTION_NAME.save({_id:ObjectId(),NEW_DATE})
 //update document user_id = 02 to set the e-mail field with group@qq.com
 
-    db.shiyanlou.update({"user_id":"02","e-mail":"test@qq.com"},{$set:{"e-mail":"group@qq.com"}});
+    db.shiyanlou.update({"user_id":"02","e-mail":"test@qq.com"},{$set:{"e-mail":"group@qq.com"}}); --update one document.
+     db.shiyanlou.update({"user_id":"02","e-mail":"test@qq.com"},{$set:{"e-mail":"group@qq.com"}},{multi:true}) --update multi documents.
+    db.shiyanlou.save({'_id':ObjectId('57185786eb523ac496c2ed6e'},{name:'louis',e-mail:'louis.he@missionsky.com',date:'2017'}); --update object id 57185786eb523ac496c2ed6e
     
     
