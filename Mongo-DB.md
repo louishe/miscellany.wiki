@@ -1,6 +1,7 @@
-document之间的关系：
-    嵌套，引用
-两个document, user and address:
+Document之间的关系：
+1. 嵌套.
+2. 引用
+两个documents, user and address:
 {
    "name": "Tom Hanks",
    "contact": "987654321",
