@@ -104,3 +104,13 @@
     default-language	string	    默认为英语
     language_override	string	    默认值为 language
     
+
+### 4.聚合
+
+    db.COLLECTION_NAME.aggregate({$match:{x:1},{limit:NUM},$group:{_id:$age}})
+    --optional:
+      $match:查询，跟find一样；
+      $limit：限制显示结果数量；
+      $skip：忽略结果数量；
+      $sort：排序；
+      $group：按照给定表达式组合结果
