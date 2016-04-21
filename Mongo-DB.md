@@ -15,7 +15,7 @@
       "state": "sichuan"
     }#address文档
 
- 嵌套--user嵌套address:
+    嵌套--user嵌套address:
     {
       "name": "Tom Hanks",
       "contact": "987654321",
@@ -35,7 +35,7 @@
        }]
     }#这就是嵌入式的关系
 
- 引用--user引用address:
+    引用--user引用address:
     {
       "contact": "987654321",
       "dob": "01-01-1991",
