@@ -62,5 +62,25 @@
     db.shiyanlou.update({"user_id":"02","e-mail":"test@qq.com"},{$set:{"e-mail":"group@qq.com"}}); --update one document.
      db.shiyanlou.update({"user_id":"02","e-mail":"test@qq.com"},{$set:{"e-mail":"group@qq.com"}},{multi:true}) --update multi documents.
     db.shiyanlou.save({'_id':ObjectId('57185786eb523ac496c2ed6e'},{name:'louis',e-mail:'louis.he@missionsky.com',date:'2017'}); --update object id 57185786eb523ac496c2ed6e
+
+type operation
+    双精度型-1
+    字符串-2
+    对象-3
+    数组-4
+    二进制数据-5
+    对象ID-7
+    布尔类型-8
+    数据-9
+    空-10
+    正则表达式-11
+    JS代码-13
+    符号-14
+    有作用域的JS代码-15
+    32位整型数-16
+    时间戳-17
+    64位整型数-18
+    Min key-255
+    Max key-127
     
     
