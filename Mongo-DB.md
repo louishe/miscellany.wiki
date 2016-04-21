@@ -45,3 +45,6 @@
         ObjectId("52ffc4a5d85242602e000000")    #对应address文档的id字段
       ]
     }#这就是引用式关系
+
+# 2. document update.
+    db.COLLECTION_NAME.update(SELECTION_CRITERIA,UPDATED_DATA)
