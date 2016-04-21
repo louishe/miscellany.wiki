@@ -106,6 +106,8 @@
     
 
 ### 4.聚合
+    主要用于处理数据(诸如统计平均值,求和等)，并返回计算后的数据结果。有点类似sql语句中的 count(*).
+
 
     db.COLLECTION_NAME.aggregate({$match:{x:1},{limit:NUM},$group:{_id:$age}})
     --optional:
