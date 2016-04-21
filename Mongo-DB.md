@@ -85,4 +85,22 @@
     Max key-127
 
     db.shiyanlou.find({"name":{$type:2}})--find out all data that name is string
+    排序：sort
+    db.COLLECTION_NAME.find().sort({KEY:1|-1})
+    索引：ensureIndex
+    db.COLLECTION_NAME.ensureIndex({KEY:1|-1}) --1代表升序，-1代表降序
+    --optional:
+    ensureIndex()的可选参数：
+
+    参数  	        类型	      描述
+    background	        Boolean	    建立索引要不要阻塞其他数据库操作，默认为false
+    unique	        Boolean	    建立的索引是否唯一，默认false
+    name	        string	    索引的名称，若未指定，系统自动生成
+    dropDups	        Boolean	    建立唯一索引时，是否删除重复记录，默认flase
+    sparse	        Boolean	    对文档不存在的字段数据不启用索引，默认false
+    expireAfterSeconds	integer	    设置集合的生存时间，单位为秒
+    v	                index version	索引的版本号
+    weights	        document	索引权重值，范围为1到99999
+    default-language	string	    默认为英语
+    language_override	string	    默认值为 language
     
