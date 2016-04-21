@@ -48,6 +48,7 @@
 
 # 2. document update.
     db.COLLECTION_NAME.update(SELECTION_CRITERIA,UPDATED_DATA)
+    db.COLLECTION_NAME.save({_id:ObjectId(),NEW_DATE})
 //update document user_id = 02 to set the e-mail field with group@qq.com
 
     db.shiyanlou.update({"user_id":"02","e-mail":"test@qq.com"},{$set:{"e-mail":"group@qq.com"}});
