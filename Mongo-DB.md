@@ -63,7 +63,8 @@
      db.shiyanlou.update({"user_id":"02","e-mail":"test@qq.com"},{$set:{"e-mail":"group@qq.com"}},{multi:true}) --update multi documents.
     db.shiyanlou.save({'_id':ObjectId('57185786eb523ac496c2ed6e'},{name:'louis',e-mail:'louis.he@missionsky.com',date:'2017'}); --update object id 57185786eb523ac496c2ed6e
 
-type operation
+### type operation
+
     双精度型-1
     字符串-2
     对象-3
