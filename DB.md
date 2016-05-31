@@ -1,0 +1,2 @@
+MS SQL Server:
+Primary key relies on index. For example, the default primary key also is clustered index. We can't delete the index, MS sql server will block this option.
