@@ -145,7 +145,7 @@ xhr.onreadystatechange = function () {
     }
 };
 xhr.open("TYPE", "URL", true);
-xhr.send(""); 
+xhr.send("");
 
 　　可以看到，xhr对象是通过onreadystatechange来监听Ajax的最终完成情况，这里也迎来了这次要重点讨论的主角：readyState和status。
 
