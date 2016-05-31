@@ -126,26 +126,26 @@ Ajax
 
 Ajax源码实现
 
-var getXmlHttpRequest = function () {
-    if (window.XMLHttpRequest) {
-        //主流浏览器提供了XMLHttpRequest对象
-        return new XMLHttpRequest();
-    }
-    else if (window.ActiveXObject) {
-        //低版本的IE浏览器没有提供XMLHttpRequest对象
-        //所以必须使用IE浏览器的特定实现ActiveXObject
-        return new ActiveXObject("Microsoft.XMLHTTP");
-    }
-};
-var xhr = getXmlHttpRequest();
-xhr.onreadystatechange = function () {
-    if (xhr.readyState === 4 && xhr.status === 200) {
-        //获取成功后执行操作
-        //数据在xhr.responseText
-    }
-};
-xhr.open("TYPE", "URL", true);
-xhr.send("");
+`var getXmlHttpRequest = function () {`
+    `if (window.XMLHttpRequest) {`
+        `//主流浏览器提供了XMLHttpRequest对象`
+        `return new XMLHttpRequest();`
+    `}`
+    `else if (window.ActiveXObject) {`
+        `//低版本的IE浏览器没有提供XMLHttpRequest对象`
+        `//所以必须使用IE浏览器的特定实现ActiveXObject`
+        `return new ActiveXObject("Microsoft.XMLHTTP");`
+    `}`
+`};`
+`var xhr = getXmlHttpRequest();`
+`xhr.onreadystatechange = function () {`
+    `if (xhr.readyState === 4 && xhr.status === 200) {`
+        `//获取成功后执行操作`
+        `//数据在xhr.responseText`
+    `}`
+`};`
+`xhr.open("TYPE", "URL", true);`
+`xhr.send("");`
 
 　　可以看到，xhr对象是通过onreadystatechange来监听Ajax的最终完成情况，这里也迎来了这次要重点讨论的主角：readyState和status。
 
