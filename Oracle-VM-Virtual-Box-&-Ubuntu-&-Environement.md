@@ -15,4 +15,6 @@ Ubuntu is humane, kind and convenient than other Linuxes, beautiful desktop and 
     4) Run eclipse installer to install the eclipse.
     5) Install git
       apt-get install git
+    6) install svn
+     #apt-get install subversion
  
