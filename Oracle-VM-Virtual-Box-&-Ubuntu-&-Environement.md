@@ -12,5 +12,7 @@ Ubuntu is humane, kind and convenient than other Linuxes, beautiful desktop and 
       # apt-get install openjdk-7-jdk
     3) Download eclipse
       Download eclipse on eclipse host then extract it, tar -xzvf <path/to/your-tar-file>
-    5) Run eclipse installer to install the eclipse.
+    4) Run eclipse installer to install the eclipse.
+    5) Install git
+      apt-get install git
  
