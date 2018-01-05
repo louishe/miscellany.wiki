@@ -7,14 +7,14 @@ Ubuntu is humane, kind and convenient than other Linuxes, beautiful desktop and 
 
 3. Install Java developer environment:
     1) Open a terminal (Ctrl-Alt-T) and switch it to root permissions by entering:
-      # sudo su
+      sudo su
     2) Install JDK8
-      # apt-get install openjdk-7-jdk
+      apt-get install openjdk-7-jdk
     3) Download eclipse
       Download eclipse on eclipse host then extract it, tar -xzvf <path/to/your-tar-file>
     4) Run eclipse installer to install the eclipse.
     5) Install git
       apt-get install git
     6) install svn
-     #apt-get install subversion
+     apt-get install subversion
  
