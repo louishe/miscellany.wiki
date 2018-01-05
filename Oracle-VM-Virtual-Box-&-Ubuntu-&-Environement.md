@@ -15,6 +15,8 @@ Ubuntu is humane, kind and convenient than other Linuxes, beautiful desktop and 
     4) Run eclipse installer to install the eclipse.
     5) Install git
       apt-get install git
-    6) install svn
+    6) Install svn
      apt-get install subversion
+    7) Install pycharm
+    Download pycharm community edition, extract the tar file, input command sh ./pycharm.sh to startup pycharm
  
