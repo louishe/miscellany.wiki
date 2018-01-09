@@ -63,3 +63,21 @@ node.max_local_storage_nodes: 256`
   4) Configure the connection to elastic search:
     elasticsearch.url: "http://192.168.0.131:9201"
   5) Start up and access http://192.168.0.131:5601
+
+## Configure logstash
+  1) Download Logstash on elastic host
+  2) Create a file named logstash.conf in folder $logstash$\config
+  3) Add below contnet
+`input {
+	tcp {
+	port=>5549        
+	}
+}
+output {
+	elasticsearch {
+	hosts => ["192.168.0.131:9201"]
+	index => "test-logstash-%{+YYYY-MM}"         
+	}
+}`
+  6) Logstash start up
+    > logstash.bat -f ../config/logstash.conf
