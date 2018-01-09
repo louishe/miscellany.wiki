@@ -1,4 +1,28 @@
-1. Elastic Search Shard:
+1. Elastic Search Replica:
 Precondition:
 My environment, a .exe installer, a zip installer. .exe install will add environment variables in the local system, if you want to set up the shard & replica in the same machine, kindly remember to modify the bat script in the es_home\conf folder.
-1) Shar
+1) In the same cluster, all nodes use the same cluster name
+cluster.name: elasticsearch
+2) configure if the node stores data
+node.data: true
+3) define log, data path:
+path.data: H:\elastic\6.0.0\data
+path.log: H:\elastic\6.0.0\logs
+4) define transport ip & port
+transport.tcp.port: 9301
+transport.host: 192.168.0.131
+5) define bind address of current node
+network.bind_host: 192.168.0.131
+6) defind publish host:
+network.publish_host:192.168.0.131
+7) define enabled http:
+http.enabled: true
+8) define node attribute(can be master or not)
+node.master: true
+9) define unicast attributes to configure the replica:
+discovery.zen.minimum_master_nodes: 2
+discovery.zen.fd.ping_timeout: 120s
+discovery.zen.fd.ping_retries: 6
+discovery.zen.fd.ping_interval: 20s
+discovery.zen.ping.unicast.hosts: ["192.168.0.131:9301","192.168.0.131:9300"]
+node.max_local_storage_nodes: 256
