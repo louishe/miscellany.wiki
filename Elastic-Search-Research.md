@@ -50,7 +50,7 @@ discovery.zen.fd.ping_interval: 20s
 discovery.zen.ping.unicast.hosts: ["192.168.0.131:9301","192.168.0.131:9300"]
 node.max_local_storage_nodes: 256`
 
-##Kibana configuration
+## Kibana configuration
 1. Get the zip file from Elastic.co
 2. Configure the elastic search server connection
 %kibana home%\config\kibana.yml
