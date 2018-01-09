@@ -54,12 +54,12 @@ node.max_local_storage_nodes: 256`
 1. Get the zip file from Elastic.co
 2. Configure the elastic search server connection
 %kibana home%\config\kibana.yml
-  2.1) Define kibana server bind ip: 
+  1) Define kibana server bind ip: 
     server.host: 192.168.0.131
-  2.2) Configure kibana name:
+  2) Configure kibana name:
     server.name: "My Kibana"
-  2.3) Configure kibana index
+  3) Configure kibana index
     kibana.index: ".kibana"
-  2.4) Configure the connection to elastic search:
+  4) Configure the connection to elastic search:
     elasticsearch.url: "http://192.168.0.131:9201"
-  2.5) Start up and access http://192.168.0.131:5601
+  5) Start up and access http://192.168.0.131:5601
