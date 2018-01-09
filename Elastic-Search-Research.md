@@ -81,3 +81,4 @@ output {
 }`
   6) Logstash start up
     > logstash.bat -f ../config/logstash.conf
+  7) check the console, API endpoint 9600 is shown.
