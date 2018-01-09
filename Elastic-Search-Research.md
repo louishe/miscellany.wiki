@@ -1,4 +1,4 @@
-Elastic Search Replica:
+## Elastic Search Replica:
 Precondition:
 My environment, a .exe installer, a zip installer. .exe install will add environment variables in the local system, if you want to set up the shard & replica in the same machine, kindly remember to modify the bat script in the es_home\conf folder.
 1) In the same cluster, all nodes use the same cluster name
@@ -49,3 +49,16 @@ discovery.zen.fd.ping_retries: 6
 discovery.zen.fd.ping_interval: 20s
 discovery.zen.ping.unicast.hosts: ["192.168.0.131:9301","192.168.0.131:9300"]
 node.max_local_storage_nodes: 256`
+
+##Kibana configuration
+1. Get the zip file from Elastic.co
+2. Configure the elastic search server connection
+%kibana home%\config\kibana.yml
+  1) Define kibana server bind ip: 
+    server.host: 192.168.0.131
+  2) Configure kibana name:
+    server.name: "My Kibana"
+  3) Configure kibana index
+    kibana.index: ".kibana"
+  4) Configure the connection to elastic search:
+    elasticsearch.url: "http://192.168.0.131:9201"
