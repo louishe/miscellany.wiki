@@ -62,3 +62,4 @@ node.max_local_storage_nodes: 256`
     kibana.index: ".kibana"
   4) Configure the connection to elastic search:
     elasticsearch.url: "http://192.168.0.131:9201"
+  5) Start up and access http://192.168.0.131:5601
