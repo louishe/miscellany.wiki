@@ -120,3 +120,6 @@ output {
 		codec => rubydebug
 	}
 }
+
+3. Running elastic search as a service:
+    c:\elasticsearch-{version}bin>service install
