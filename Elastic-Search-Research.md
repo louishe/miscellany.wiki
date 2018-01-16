@@ -83,3 +83,40 @@ output {
     > logstash.bat -f ../config/logstash.conf
   7) check the console, API endpoint 9600 is shown.
     http://192.168.0.131:9600
+
+   Some holes when installing ELK:
+1. X-Pack:
+    Status changed from uninitialized to red - Authentication Exception:
+Make sure below element is added in Kibana and elastic search:
+xpack.security.enabled: false (kibana.yml in kibana and elasticsearch.yml in elastic).
+
+2. Input/output multiple files
+    input {
+	file{
+		type => "suppqa3_921_biz"
+		path => ["C:/QA_Center/9.1.X_Oracle_MAT/av.biz/log/server.log"]
+	}
+	file{
+		type => "suppqa3_921_web"
+		path => ["C:/QA_Center/9.1.X_Oracle_MAT/av.web/log/server.log"]
+	}
+}	
+output {
+	if [type] == "suppqa3_921_biz" {
+		elasticsearch {
+			action => "index"
+			hosts => ["192.168.0.113:9200"]
+			index => "biz921-suppqa3"
+		}
+	}
+	if [type] == "suppqa3_921_web" {
+		elasticsearch {
+			action => "index"
+			hosts => ["192.168.0.113:9200"]
+			index => "web921-suppqa3"
+		}
+	}
+	stdout {
+		codec => rubydebug
+	}
+}
