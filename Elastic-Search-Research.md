@@ -123,3 +123,15 @@ output {
 
 3. Running elastic search as a service:
     c:\elasticsearch-{version}bin>service install
+
+Most of time, stack trace information will be recorded in the log, to fetch the stack trace, need to configure the multiple line input for logstash, below is the example of how to fetch the stack trace:
+>file{
+    type => "suppqa3_920_aca"
+    path => ["C:/inetpub/Log/920_MASS/*.log"]
+		codec => multiline {
+			pattern => "^%{TIMESTAMP_ISO8601}"
+			negate => true
+			what => "previous"
+		}
+	}
+Above pattern identities that if the log doesn't begin with timestamp, then this lien shoule follow the previous line.
