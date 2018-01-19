@@ -14,12 +14,12 @@ PS:
 >在一个分布式数据库系统中，如果各节点的初始状态一致，每个节点都执行相同的操作序列，那么他们最后能得到一个一致的状态。为保证每个节点执行相同的命令序列，需要在每一条指令上执行一个“一致性算法”以保证每个节点看到的指令一致
 
 2. Run ZooKeeper:
-  1) Download Zookeeper.
-  2) Configure initial file zoo.cfg
->tickTime=2000
-dataDir=E:/bak/zokeeper/data
-clientPort=2181
-  3) Run bin/zkServer.cmd to start up zookeeper service.
+  1) Download Zookeeper.    
+  2) Configure initial file zoo.cfg.       
+>tickTime=2000    
+dataDir=E:/bak/zokeeper/data    
+clientPort=2181    
+  3) Run bin/zkServer.cmd to start up zookeeper service.  
 
 3. Configure zookeeper cluser:
 Notice: Zookeeper cluster cannot be installed on the same machine, this means one machine one zookeeper service.
