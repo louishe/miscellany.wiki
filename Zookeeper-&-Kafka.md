@@ -32,4 +32,4 @@ Notice: Zookeeper cluster cannot be installed on the same machine, this means on
   >server.2=suppqa3-ora:2887:3887   
   >server.3=ads-server:2889:3889   
 
-  `server.A=B:C:D -- A, just a number to diff the server, B is the host which the zookeeper service is on, C and D are the ports, if C port cannot connect, then use D.
+`server.A=B:C:D -- A, just a number to diff the server, B is the host which the zookeeper service is on, C and D are the ports, if C port cannot connect, then use D.`
