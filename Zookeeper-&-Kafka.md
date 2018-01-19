@@ -20,3 +20,15 @@ PS:
 dataDir=E:/bak/zokeeper/data
 clientPort=2181
   3) Run bin/zkServer.cmd to start up zookeeper service.
+
+3. Configure zookeeper cluser:
+Notice: Zookeeper cluster cannot be installed on the same machine, this means one machine one zookeeper service.
+  1) Follow above steps to configure the basic configuration.
+  2) Add below 2 points to the configuration file zoo.cfg:
+>initLimit=5  
+>syncLimit=2
+  3) Create a file myid in the log folder, add the cluster configuration:
+>server.1=louis-he:2888:3888
+>server.2=suppqa3-ora:2887:3887
+>server.3=ads-server:2889:3889
+`server.A=B:C:D -- A, just a number to diff the server, B is the host which the zookeeper service is on, C and D are the ports, if C port cannot connect, then use D.
