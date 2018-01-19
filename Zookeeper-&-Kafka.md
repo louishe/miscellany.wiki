@@ -33,3 +33,6 @@ Notice: Zookeeper cluster cannot be installed on the same machine, this means on
   >server.3=ads-server:2889:3889   
 
 `server.A=B:C:D -- A, just a number to diff the server, B is the host which the zookeeper service is on, C and D are the ports, if C port cannot connect, then use D.`
+
+4. There are 3 kind of modes: Leader, Follower and Observer, we can configure the zookeeper service as the observer like below:
+>server.3=ads-server:2889:3889:observer  
