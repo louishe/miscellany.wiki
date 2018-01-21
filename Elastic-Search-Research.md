@@ -29,26 +29,26 @@ node.max_local_storage_nodes: 256
 
 The full example for replica:
 
-`bootstrap.memory_lock: false
-cluster.name: elasticsearch
-http.port: 9200
-node.data: true
-node.ingest: true
-node.master: true
-node.name: rmbin
-path.data: H:\elastic\6.0.0\data
-path.logs: H:\elastic\6.0.0\logs
-transport.tcp.port: 9300
-transport.host: 192.168.0.131
-network.bind_host: 192.168.0.131
-network.publish_host: 192.168.0.131
-http.enabled: true
-discovery.zen.minimum_master_nodes: 2
-discovery.zen.fd.ping_timeout: 120s
-discovery.zen.fd.ping_retries: 6
-discovery.zen.fd.ping_interval: 20s
-discovery.zen.ping.unicast.hosts: ["192.168.0.131:9301","192.168.0.131:9300"]
-node.max_local_storage_nodes: 256`
+>bootstrap.memory_lock: false   
+>cluster.name: elasticsearch   
+>http.port: 9200   
+>node.data: true   
+>node.ingest: true   
+>node.master: true   
+>node.name: rmbin   
+>path.data: H:\elastic\6.0.0\data   
+>path.logs: H:\elastic\6.0.0\logs   
+>transport.tcp.port: 9300   
+>transport.host: 192.168.0.131   
+>network.bind_host: 192.168.0.131   
+>network.publish_host: 192.168.0.131   
+>http.enabled: true   
+>discovery.zen.minimum_master_nodes: 2   
+>discovery.zen.fd.ping_timeout: 120s   
+>discovery.zen.fd.ping_retries: 6   
+>discovery.zen.fd.ping_interval: 20s   
+>discovery.zen.ping.unicast.hosts: ["192.168.0.131:9301","192.168.0.131:9300"]   
+>node.max_local_storage_nodes: 256      
 
 ## Kibana configuration
 1. Get the zip file from Elastic.co
