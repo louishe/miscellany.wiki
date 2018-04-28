@@ -1,4 +1,7 @@
 Based on the Ubuntu:
+Get the root permission:
+su -i
+
 1. Upgrade Ubuntu.
 sudo apt-get update
 2. Download deb package from docker host.
@@ -31,3 +34,12 @@ docker run -d -P training/webapp python app.py
 
 Assign a fixed port when run docker application:
 docker run -d -p 5000:5000 training/webapp python app.py
+
+View output of the container:
+docker logs -f (container_name | container id)
+
+Check PID of container:
+docker top (container id | container name)
+
+Check bottom information of container:
+docker inspect (container id | container name)
