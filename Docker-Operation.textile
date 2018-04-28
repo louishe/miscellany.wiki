@@ -21,3 +21,13 @@ Check output of the container:
 docker logs (container id | container name)
 Stop container:
 docker stop (container id | container name)
+
+Run a web application:
+Load a  image:
+docker pull training/webapp
+
+docker run -d -P training/webapp python app.py
+(-d: container run on backend, -P: mapping network of container to the host)
+
+Assign a fixed port when run docker application:
+docker run -d -p 5000:5000 training/webapp python app.py
