@@ -1,10 +1,10 @@
-Uninstall:
-apt-get remove packagename --purge && apt-get autoremove --purge && apt-get clean 
-Upgrade:
-apt-get update && apt-get upgrade
+Uninstall: 
+apt-get remove packagename --purge && apt-get autoremove --purge && apt-get clean  
+Upgrade:  
+apt-get update && apt-get upgrade   
 
-apt-cache show packagename 获取包的相关信息，如说明、大小、版本等
-apt-cache depends packagename 了解使用依赖
+apt-cache show packagename 获取包的相关信息，如说明、大小、版本等 
+apt-cache depends packagename 了解使用依赖 
 apt-cache rdepends packagename 是查看该包被哪些包依赖
 apt-get install packagename 安装包
 apt-get install package=version 指定安装版本
